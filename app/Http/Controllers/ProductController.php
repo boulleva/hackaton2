@@ -10,7 +10,7 @@ class ProductController extends Controller
     // Halaman katalog produk
     public function index()
     {
-        $products = Product::all(); // atau ->paginate(9)
+        $products = \App\Models\Product::all(); // atau ->paginate(9)
         return view('product.index', compact('products'));
     }
 
